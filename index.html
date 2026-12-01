@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXFORM | Do conceito à forma em 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="https://cdnjs.cloudflare.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio">NEXFORM</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#servicos">Serviços</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="#contato" class="nav-cta">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Modelagem e impressão 3D sob medida</p>
+          <h1>Do conceito à forma em 3D.</h1>
+          <p class="hero-text">A NEXFORM transforma suas ideias em modelos 3D e peças impressas sob medida. Você imagina, a gente desenvolve.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="catalogo.html">Ver catálogo</a>
+            <a class="btn btn-secondary" href="#contato">Falar com a gente</a>
+          </div>
+          <p class="hero-note">Projetos pessoais, utilitários, peças decorativas e muito mais. Conte sua ideia e avaliamos a melhor forma de fazer.</p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-media hero-media-brand">
+            <img src="imagens/ironman.jpg" alt="Action figure Homem de Ferro em destaque">
+            <div class="hero-brand">
+              <span class="hero-brand-kicker">NEXFORM</span>
+              <span class="hero-brand-line">Modelagem e impressão 3D</span>
+            </div>
+          </div>
+          <div class="hero-viewer">
+            <p class="viewer-label">Exemplo em 3D</p>
+            <model-viewer src="modelos/ironman.glb" alt="Modelo 3D do Homem de Ferro" auto-rotate camera-controls touch-action="pan-y" shadow-intensity="1" environment-image="neutral" exposure="1.1"></model-viewer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container">
+        <p class="eyebrow">Sobre a NEXFORM</p>
+        <div class="section-head">
+          <h2>Uma equipe focada em tirar ideias do papel.</h2>
+          <p>Recebemos sua referência (imagem, rascunho ou descrição) e ajudamos a transformar em modelo 3D com qualidade e cuidado, do conceito até a produção alinhada com você.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="panel">
+            <h3>Atendimento por briefing</h3>
+            <p>Você traz a ideia e referências. A gente organiza requisitos, viabilidade e próximos passos com clareza.</p>
+          </article>
+          <article class="panel">
+            <h3>Acompanhamento do processo</h3>
+            <p>Da modelagem à entrega/acordo final, você acompanha as etapas e valida antes de avançar.</p>
+          </article>
+          <article class="panel">
+            <h3>Ajustes combinados</h3>
+            <p>Comunicação direta para refinamentos, mudanças e decisões importantes durante o projeto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="servicos">
+      <div class="container">
+        <p class="eyebrow">O que fazemos</p>
+        <div class="section-head split">
+          <h2>Serviços sob medida para cada projeto.</h2>
+          <p>Traga sua ideia, referências e prazos desejados. Retornamos com orientações e próximos passos.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-index">01</span>
+            <h3>Modelagem 3D sob medida</h3>
+            <p>Modelos criados a partir da sua ideia ou referência, prontos para visualização e para produção.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-index">02</span>
+            <h3>Impressão 3D</h3>
+            <p>Produção da peça conforme combinação de material, acabamento e finalidade definida no alinhamento.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-index">03</span>
+            <h3>Preparação para impressão</h3>
+            <p>Revisão de detalhes, orientações de partes/encaixes e ajustes para facilitar a produção do projeto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Fale com a gente</p>
+          <h2>Conte sua ideia. A gente retorna com os próximos passos.</h2>
+          <p class="section-text">Respondemos para alinhar detalhes, viabilidade e caminho de execução. Se preferir, chame direto por um dos canais abaixo.</p>
+          <div class="contact-list">
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">WhatsApp: (00) 00000-0000</a>
+            <a href="https://instagram.com/nexform" target="_blank" rel="noreferrer">Instagram: @nexform</a>
+            <a href="mailto:contato@nexform.com">E-mail: contato@nexform.com</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label>
+            Nome
+            <input type="text" name="nome" required>
+          </label>
+          <label>
+            WhatsApp ou E-mail
+            <input type="text" name="contato" required>
+          </label>
+          <label>
+            O que você quer desenvolver?
+            <textarea name="mensagem" required></textarea>
+          </label>
+          <label>
+            Referências/links (opcional)
+            <input type="text" name="referencias">
+          </label>
+          <label>
+            Prazo desejado (opcional)
+            <input type="text" name="prazo">
+          </label>
+          <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+          <p class="form-note" id="form-note">Respondemos o mais rápido possível.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> NEXFORM. Modelagem e impressão 3D sob medida.</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

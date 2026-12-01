@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto | NEXFORM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="https://cdnjs.cloudflare.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html#inicio">NEXFORM</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#sobre">Sobre nós</a>
+        <a href="index.html#servicos">Serviços</a>
+        <a href="catalogo.html" class="is-active">Catálogo</a>
+        <a href="index.html#contato" class="nav-cta">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section product-section">
+      <div class="container product-layout">
+        <div class="product-viewer-panel">
+          <p class="eyebrow">Visualização 3D</p>
+          <h1 id="product-title">Projeto em destaque</h1>
+          <p class="section-text" id="product-summary">Carregando informações do projeto.</p>
+
+          <div class="product-image">
+            <img id="product-image" src="imagens/ironman.jpg" alt="Imagem do projeto">
+          </div>
+
+          <div class="viewer-wrap">
+            <div class="viewer-toolbar">
+              <p>Arraste para girar. Use scroll ou pinch para zoom.</p>
+              <button class="btn btn-secondary btn-small" id="load-model-btn" type="button">Carregar visualização 3D</button>
+            </div>
+            <div class="model-stage" id="model-stage">
+              <div class="model-placeholder" id="model-placeholder">
+                <span>Visualização 3D sob demanda</span>
+                <strong>Carregue o modelo para explorar em todos os ângulos.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="product-info-panel">
+          <p class="catalog-tag" id="product-tag">Categoria</p>
+          <h2>Sobre este projeto</h2>
+          <p id="product-description">Descrição do projeto.</p>
+
+          <div class="info-block">
+            <h3>O que pode ser personalizado</h3>
+            <ul id="product-points">
+              <li>Escala e dimensões</li>
+              <li>Acabamento e detalhes</li>
+              <li>Base, partes e montagem</li>
+            </ul>
+          </div>
+
+          <div class="info-block">
+            <h3>Como solicitar</h3>
+            <p>Envie referências, medidas desejadas e prazo. A NEXFORM retorna com orientação e próximos passos.</p>
+          </div>
+
+          <a class="btn btn-primary" id="project-contact-link" href="index.html#contato">Solicitar orçamento / Falar sobre este projeto</a>
+          <a class="text-link back-link" href="catalogo.html">Voltar para o catálogo</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> NEXFORM. Modelagem e impressão 3D sob medida.</p>
+      <a href="catalogo.html">Ver catálogo</a>
+    </div>
+  </footer>
+
+  <script src="js/product.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
