@@ -104,6 +104,7 @@
       viewer.setAttribute('src', project.modelSrc);
       viewer.setAttribute('alt', project.title + ' em visualização 3D');
       viewer.setAttribute('camera-controls', '');
+      viewer.setAttribute('touch-action', 'pan-y');
       viewer.setAttribute('auto-rotate', '');
       viewer.setAttribute('shadow-intensity', '1');
       viewer.setAttribute('environment-image', 'neutral');
