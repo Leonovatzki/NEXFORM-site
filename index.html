@@ -10,139 +10,130 @@
   <link rel="stylesheet" href="css/style.css">
   <script type="module" src="https://cdnjs.cloudflare.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
 </head>
-<body>
+<body data-page="inicio">
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#inicio">NEXFORM</a>
-      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="logo" href="index.html">NEXFORM</a>
       <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre nós</a>
-        <a href="#servicos">Serviços</a>
-        <a href="catalogo.html">Catálogo</a>
-        <a href="#contato" class="nav-cta">Contato</a>
+        <a href="index.html" data-nav="inicio">Início</a>
+        <a href="sobre.html" data-nav="sobre">Sobre</a>
+        <a href="servicos.html" data-nav="servicos">Serviços</a>
+        <a href="catalogo.html" data-nav="catalogo">Catálogo</a>
+        <a href="loja.html" data-nav="loja">Loja</a>
+        <a href="contato.html" data-nav="contato">Contato</a>
       </nav>
+      <div class="header-actions">
+        <a class="header-link login-link" href="login.html" data-user-link>Entrar</a>
+        <a class="header-link cart-link" href="carrinho.html">
+          Carrinho <span class="cart-count" data-cart-count>0</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="inicio">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">Modelagem e impressão 3D sob medida</p>
-          <h1>Do conceito à forma em 3D.</h1>
-          <p class="hero-text">A NEXFORM transforma suas ideias em modelos 3D e peças impressas sob medida. Você imagina, a gente desenvolve.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="catalogo.html">Ver catálogo</a>
-            <a class="btn btn-secondary" href="#contato">Falar com a gente</a>
-          </div>
-          <p class="hero-note">Projetos pessoais, utilitários, peças decorativas e muito mais. Conte sua ideia e avaliamos a melhor forma de fazer.</p>
-        </div>
-        <div class="hero-visual">
-          <div class="hero-media hero-media-brand">
-            <img src="imagens/ironman.jpg" alt="Action figure Homem de Ferro em destaque">
-            <div class="hero-brand">
-              <span class="hero-brand-kicker">NEXFORM</span>
-              <span class="hero-brand-line">Modelagem e impressão 3D</span>
-            </div>
-          </div>
-          <div class="hero-viewer">
-            <p class="viewer-label">Exemplo em 3D</p>
-            <model-viewer src="modelos/ironman.glb" alt="Modelo 3D do Homem de Ferro" auto-rotate camera-controls touch-action="pan-y" shadow-intensity="1" environment-image="neutral" exposure="1.1"></model-viewer>
-          </div>
+    <section class="hero-banner">
+      <div class="banner-collage" aria-hidden="true">
+        <img src="imagens/ironman.jpg" alt="">
+        <img src="imagens/gohan.jpg" alt="">
+        <img src="imagens/ironside.jpg" alt="">
+        <img src="imagens/bridao.jpg" alt="">
+      </div>
+      <div class="banner-content">
+        <p class="eyebrow">Modelagem e impressão 3D sob medida</p>
+        <h1 class="banner-title">NEXFORM</h1>
+        <p class="banner-text">Transformamos referências, ideias e rascunhos em modelos 3D e peças impressas com acabamento profissional.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="catalogo.html">Explorar catálogo</a>
+          <a class="btn btn-secondary" href="loja.html">Ir para a loja</a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="sobre">
+    <section class="section">
+      <div class="container viewer-feature">
+        <div class="viewer-copy">
+          <p class="eyebrow">Exemplo em 3D</p>
+          <h2>Gire, aproxime e explore cada detalhe.</h2>
+          <p>Veja o Homem de Ferro em tempo real direto no navegador. Arraste para girar e use o scroll ou a pinça para dar zoom.</p>
+          <a class="btn btn-secondary" href="produto.html?id=ironman">Ver detalhes do projeto</a>
+        </div>
+        <div class="viewer-panel">
+          <model-viewer src="modelos/ironman.glb" alt="Modelo 3D do Homem de Ferro" auto-rotate camera-controls touch-action="pan-y" shadow-intensity="1" environment-image="neutral" exposure="1.1"></model-viewer>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
       <div class="container">
         <p class="eyebrow">Sobre a NEXFORM</p>
         <div class="section-head">
-          <h2>Uma equipe focada em tirar ideias do papel.</h2>
-          <p>Recebemos sua referência (imagem, rascunho ou descrição) e ajudamos a transformar em modelo 3D com qualidade e cuidado, do conceito até a produção alinhada com você.</p>
+          <h2>Ideias que saem do papel e ganham forma.</h2>
+          <p>Trabalhamos do conceito à peça final, com comunicação direta e ajustes combinados em cada etapa do projeto.</p>
         </div>
         <div class="feature-grid">
           <article class="panel">
             <h3>Atendimento por briefing</h3>
-            <p>Você traz a ideia e referências. A gente organiza requisitos, viabilidade e próximos passos com clareza.</p>
+            <p>Você traz a ideia e as referências. A gente organiza requisitos, viabilidade e próximos passos com clareza.</p>
           </article>
           <article class="panel">
             <h3>Acompanhamento do processo</h3>
-            <p>Da modelagem à entrega/acordo final, você acompanha as etapas e valida antes de avançar.</p>
+            <p>Da modelagem à entrega, você acompanha as etapas e valida antes de avançar.</p>
           </article>
           <article class="panel">
             <h3>Ajustes combinados</h3>
             <p>Comunicação direta para refinamentos, mudanças e decisões importantes durante o projeto.</p>
           </article>
         </div>
+        <div class="section-cta">
+          <a class="text-link" href="sobre.html">Conhecer a NEXFORM</a>
+        </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="servicos">
+    <section class="section">
       <div class="container">
         <p class="eyebrow">O que fazemos</p>
-        <div class="section-head split">
+        <div class="section-head">
           <h2>Serviços sob medida para cada projeto.</h2>
-          <p>Traga sua ideia, referências e prazos desejados. Retornamos com orientações e próximos passos.</p>
+          <p>Modelagem, impressão e preparação pensadas para o seu objetivo, do protótipo à peça final.</p>
         </div>
         <div class="service-grid">
           <article class="service-card">
             <span class="service-index">01</span>
             <h3>Modelagem 3D sob medida</h3>
-            <p>Modelos criados a partir da sua ideia ou referência, prontos para visualização e para produção.</p>
+            <p>Modelos criados a partir da sua ideia ou referência, prontos para visualização e produção.</p>
           </article>
           <article class="service-card">
             <span class="service-index">02</span>
             <h3>Impressão 3D</h3>
-            <p>Produção da peça conforme combinação de material, acabamento e finalidade definida no alinhamento.</p>
+            <p>Produção da peça conforme material, acabamento e finalidade definidos no alinhamento.</p>
           </article>
           <article class="service-card">
             <span class="service-index">03</span>
             <h3>Preparação para impressão</h3>
-            <p>Revisão de detalhes, orientações de partes/encaixes e ajustes para facilitar a produção do projeto.</p>
+            <p>Revisão de detalhes, orientações de partes e ajustes para facilitar a produção do projeto.</p>
           </article>
+        </div>
+        <div class="section-cta">
+          <a class="text-link" href="servicos.html">Ver todos os serviços</a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contato">
-      <div class="container contact-grid">
+    <section class="section section-alt">
+      <div class="container cta-panel">
         <div>
-          <p class="eyebrow">Fale com a gente</p>
+          <p class="eyebrow">Próximo passo</p>
           <h2>Conte sua ideia. A gente retorna com os próximos passos.</h2>
-          <p class="section-text">Respondemos para alinhar detalhes, viabilidade e caminho de execução. Se preferir, chame direto por um dos canais abaixo.</p>
-          <div class="contact-list">
-            <a href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">WhatsApp: (00) 00000-0000</a>
-            <a href="https://instagram.com/nexform" target="_blank" rel="noreferrer">Instagram: @nexform</a>
-            <a href="mailto:contato@nexform.com">E-mail: contato@nexform.com</a>
-          </div>
         </div>
-        <form class="contact-form" id="contact-form">
-          <label>
-            Nome
-            <input type="text" name="nome" required>
-          </label>
-          <label>
-            WhatsApp ou E-mail
-            <input type="text" name="contato" required>
-          </label>
-          <label>
-            O que você quer desenvolver?
-            <textarea name="mensagem" required></textarea>
-          </label>
-          <label>
-            Referências/links (opcional)
-            <input type="text" name="referencias">
-          </label>
-          <label>
-            Prazo desejado (opcional)
-            <input type="text" name="prazo">
-          </label>
-          <button class="btn btn-primary" type="submit">Enviar mensagem</button>
-          <p class="form-note" id="form-note">Respondemos o mais rápido possível.</p>
-        </form>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="contato.html">Falar com a NEXFORM</a>
+          <a class="btn btn-secondary" href="loja.html">Ver produtos</a>
+        </div>
       </div>
     </section>
   </main>
@@ -150,7 +141,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© <span id="year"></span> NEXFORM. Modelagem e impressão 3D sob medida.</p>
-      <a href="#inicio">Voltar ao topo</a>
+      <div class="footer-links">
+        <a href="loja.html">Loja</a>
+        <a href="contato.html">Contato</a>
+      </div>
     </div>
   </footer>
 

@@ -9,20 +9,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-page="catalogo">
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html#inicio">NEXFORM</a>
-      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="logo" href="index.html">NEXFORM</a>
       <nav class="main-nav" aria-label="Navegação principal">
-        <a href="index.html#inicio">Início</a>
-        <a href="index.html#sobre">Sobre nós</a>
-        <a href="index.html#servicos">Serviços</a>
-        <a href="catalogo.html" class="is-active">Catálogo</a>
-        <a href="index.html#contato" class="nav-cta">Contato</a>
+        <a href="index.html" data-nav="inicio">Início</a>
+        <a href="sobre.html" data-nav="sobre">Sobre</a>
+        <a href="servicos.html" data-nav="servicos">Serviços</a>
+        <a href="catalogo.html" data-nav="catalogo">Catálogo</a>
+        <a href="loja.html" data-nav="loja">Loja</a>
+        <a href="contato.html" data-nav="contato">Contato</a>
       </nav>
+      <div class="header-actions">
+        <a class="header-link login-link" href="login.html" data-user-link>Entrar</a>
+        <a class="header-link cart-link" href="carrinho.html">
+          Carrinho <span class="cart-count" data-cart-count>0</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -31,64 +38,16 @@
       <div class="container">
         <p class="eyebrow">Catálogo</p>
         <h1>Projetos e modelos em destaque.</h1>
-        <p class="section-text">Vitrine de referências e projetos desenvolvidos pela NEXFORM. Para solicitar um projeto parecido ou tirar dúvidas, fale com a gente.</p>
+        <p class="section-text">Vitrine de referências e projetos desenvolvidos pela NEXFORM. Clique em um modelo para ver os detalhes e a visualização 3D.</p>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-tight">
       <div class="container">
         <div class="catalog-toolbar">
           <p>Exemplos para inspiração. Cada projeto pode ser adaptado ao seu briefing.</p>
         </div>
-        <div class="catalog-grid">
-          <article class="catalog-card">
-            <a class="catalog-media" href="produto.html?id=ironman">
-              <img src="imagens/ironman.jpg" alt="Action figure Homem de Ferro">
-            </a>
-            <div class="catalog-body">
-              <p class="catalog-tag">Action figure personalizada</p>
-              <h2><a href="produto.html?id=ironman">Homem de Ferro</a></h2>
-              <p>Modelagem de action figure personalizada com foco em pose, detalhes e preparo para impressão.</p>
-              <a class="text-link" href="produto.html?id=ironman">Ver detalhes</a>
-            </div>
-          </article>
-
-          <article class="catalog-card">
-            <a class="catalog-media" href="produto.html?id=gohan">
-              <img src="imagens/gohan.jpg" alt="Action figure Gohan">
-            </a>
-            <div class="catalog-body">
-              <p class="catalog-tag">Action figure personalizada</p>
-              <h2><a href="produto.html?id=gohan">Gohan</a></h2>
-              <p>Modelagem de action figure personalizada com acabamento pensado para visualização e produção.</p>
-              <a class="text-link" href="produto.html?id=gohan">Ver detalhes</a>
-            </div>
-          </article>
-
-          <article class="catalog-card">
-            <a class="catalog-media" href="produto.html?id=bridao">
-              <img src="imagens/bridao.jpg" alt="Enfeite técnico Bridão">
-            </a>
-            <div class="catalog-body">
-              <p class="catalog-tag">Enfeites técnicos</p>
-              <h2><a href="produto.html?id=bridao">Bridão</a></h2>
-              <p>Peça técnica/modelo funcional com foco em forma, encaixe e aplicação prática.</p>
-              <a class="text-link" href="produto.html?id=bridao">Ver detalhes</a>
-            </div>
-          </article>
-
-          <article class="catalog-card">
-            <a class="catalog-media" href="produto.html?id=medalhaside">
-              <img src="imagens/ironside.jpg" alt="Enfeite técnico Botão Iron Side">
-            </a>
-            <div class="catalog-body">
-              <p class="catalog-tag">Enfeites técnicos</p>
-              <h2><a href="produto.html?id=medalhaside">Botão Iron Side</a></h2>
-              <p>Enfeite/peça técnica desenvolvida para uso personalizado, com atenção a detalhes e produção.</p>
-              <a class="text-link" href="produto.html?id=medalhaside">Ver detalhes</a>
-            </div>
-          </article>
-        </div>
+        <div class="catalog-grid" id="catalog-grid"></div>
       </div>
     </section>
   </main>
@@ -96,10 +55,15 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© <span id="year"></span> NEXFORM. Modelagem e impressão 3D sob medida.</p>
-      <a href="index.html#contato">Solicitar projeto</a>
+      <div class="footer-links">
+        <a href="loja.html">Loja</a>
+        <a href="contato.html">Contato</a>
+      </div>
     </div>
   </footer>
 
+  <script src="js/data.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

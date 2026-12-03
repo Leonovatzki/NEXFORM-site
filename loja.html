@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja | NEXFORM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="loja">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXFORM</a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="index.html" data-nav="inicio">Início</a>
+        <a href="sobre.html" data-nav="sobre">Sobre</a>
+        <a href="servicos.html" data-nav="servicos">Serviços</a>
+        <a href="catalogo.html" data-nav="catalogo">Catálogo</a>
+        <a href="loja.html" data-nav="loja">Loja</a>
+        <a href="contato.html" data-nav="contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-link login-link" href="login.html" data-user-link>Entrar</a>
+        <a class="header-link cart-link" href="carrinho.html">
+          Carrinho <span class="cart-count" data-cart-count>0</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Loja NEXFORM</p>
+        <h1>Leve um projeto ou monte a sua miniatura.</h1>
+        <p class="section-text">Escolha um modelo pronto ou personalize do zero. Adicione ao carrinho, crie sua conta e finalize o pedido com a nossa equipe.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="store-toolbar">
+          <p>Preços de referência. Valores finais, frete e prazo são confirmados no atendimento.</p>
+          <a class="text-link" href="contato.html">Falar sobre um projeto</a>
+        </div>
+        <div class="store-grid" id="store-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> NEXFORM. Modelagem e impressão 3D sob medida.</p>
+      <div class="footer-links">
+        <a href="carrinho.html">Carrinho</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
