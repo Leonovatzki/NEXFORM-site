@@ -2,7 +2,7 @@
   if (typeof window.NEXFORM_getProduct !== 'function') return;
 
   const params = new URLSearchParams(window.location.search);
-  const product = window.NEXFORM_getProduct(params.get('id') || 'ironman');
+  const product = window.NEXFORM_getProduct(params.get('id') || 'homem-de-ferro');
   if (!product) return;
 
   const titleEl = document.getElementById('product-title');
@@ -33,6 +33,11 @@
   if (viewerEl) {
     viewerEl.setAttribute('src', product.model);
     viewerEl.setAttribute('alt', product.title + ' em visualização 3D');
+  }
+
+  const backEl = document.querySelector('.back-link');
+  if (backEl && product.category) {
+    backEl.href = 'catalogo.html?categoria=' + encodeURIComponent(product.category);
   }
 
   if (linkEl) {

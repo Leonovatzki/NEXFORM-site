@@ -38,7 +38,7 @@
       <div class="container">
         <p class="eyebrow">Catálogo</p>
         <h1>Projetos e modelos em destaque.</h1>
-        <p class="section-text">Vitrine de referências e projetos desenvolvidos pela NEXFORM. Clique em um modelo para ver os detalhes e a visualização 3D.</p>
+        <p class="section-text">Escolha uma categoria e clique em um modelo para abrir a visualização 3D. Todos os projetos podem ser adaptados ao seu briefing.</p>
       </div>
     </section>
 
@@ -47,7 +47,11 @@
         <div class="catalog-toolbar">
           <p>Exemplos para inspiração. Cada projeto pode ser adaptado ao seu briefing.</p>
         </div>
-        <div class="catalog-grid" id="catalog-grid"></div>
+
+        <div class="catalog-tabs" id="catalog-tabs" role="tablist" aria-label="Categorias do catálogo"></div>
+        <p class="catalog-tab-desc" id="catalog-tab-desc"></p>
+
+        <div class="catalog-grid" id="catalog-grid" role="tabpanel" tabindex="0"></div>
       </div>
     </section>
   </main>

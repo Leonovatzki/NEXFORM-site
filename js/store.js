@@ -1,6 +1,14 @@
 (function () {
   const CART_KEY = 'nexformCart';
   const USER_KEY = 'nexformUser';
+  const LEGACY_IDS = {
+    ironman: 'homem-de-ferro',
+    ironside: 'medalha-iron-side',
+    medalhabaron: 'medalha-barao',
+    medalhaegito: 'medalha-egito',
+    medalhasnake: 'medalha-snake',
+    sorigor: 'sor-igor'
+  };
 
   function products() {
     return window.NEXFORM_PRODUCTS || [];
@@ -31,7 +39,21 @@
   function readCart() {
     try {
       const raw = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
-      return Array.isArray(raw) ? raw : [];
+      if (!Array.isArray(raw)) return [];
+      const merged = [];
+      raw.forEach(function (entry) {
+        const id = LEGACY_IDS[entry.id] || entry.id;
+        if (!id) return;
+        const existing = merged.find(function (item) {
+          return item.id === id;
+        });
+        if (existing) {
+          existing.qty = (Number(existing.qty) || 0) + (Number(entry.qty) || 0);
+        } else {
+          merged.push({ id: id, qty: Number(entry.qty) || 0 });
+        }
+      });
+      return merged;
     } catch (error) {
       return [];
     }
