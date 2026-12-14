@@ -5,9 +5,7 @@
   const tabsEl = document.getElementById('catalog-tabs');
   const descEl = document.getElementById('catalog-tab-desc');
   const categories = window.NEXFORM_CATEGORIES || [];
-  const products = (window.NEXFORM_PRODUCTS || []).filter(function (product) {
-    return !product.storeOnly;
-  });
+  const products = window.NEXFORM_PRODUCTS || [];
 
   if (!categories.length) return;
 
@@ -72,21 +70,24 @@
 
     if (descEl && category) {
       descEl.textContent = category.description;
-      if (active === 'personalizado') {
-        descEl.appendChild(document.createTextNode(' '));
-        const link = document.createElement('a');
-        link.className = 'catalog-tab-cta';
-        link.href = 'produto.html?id=miniatura-personalizada';
-        link.textContent = 'Monte a sua miniatura →';
-        descEl.appendChild(link);
-      }
     }
 
     grid.setAttribute('aria-labelledby', 'tab-' + active);
 
     const list = productsFor(active);
     if (!list.length) {
-      grid.innerHTML = '<p class="catalog-empty">Nenhum projeto nesta categoria por enquanto.</p>';
+      if (active === 'personalizado') {
+        grid.innerHTML = [
+          '<article class="catalog-cta">',
+          '  <p class="eyebrow">Projeto sob medida</p>',
+          '  <h2>Monte o seu projeto com a LN Design.</h2>',
+          '  <p>Envie referências, um rascunho ou fotos. A gente desenvolve a modelagem 3D do zero, com ajustes de detalhe, escala e viabilidade antes da produção.</p>',
+          '  <a class="btn btn-primary" href="contato.html">Começar meu projeto</a>',
+          '</article>'
+        ].join('');
+      } else {
+        grid.innerHTML = '<p class="catalog-empty">Nenhum projeto nesta categoria por enquanto.</p>';
+      }
       return;
     }
 

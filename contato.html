@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato | NEXFORM</title>
+  <title>Contato | LN Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,20 +12,15 @@
 <body data-page="contato">
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html">NEXFORM</a>
+      <a class="logo" href="index.html">LN Design</a>
       <nav class="main-nav" aria-label="Navegação principal">
         <a href="index.html" data-nav="inicio">Início</a>
         <a href="sobre.html" data-nav="sobre">Sobre</a>
         <a href="servicos.html" data-nav="servicos">Serviços</a>
         <a href="catalogo.html" data-nav="catalogo">Catálogo</a>
-        <a href="loja.html" data-nav="loja">Loja</a>
         <a href="contato.html" data-nav="contato">Contato</a>
       </nav>
       <div class="header-actions">
-        <a class="header-link login-link" href="login.html" data-user-link>Entrar</a>
-        <a class="header-link cart-link" href="carrinho.html">
-          Carrinho <span class="cart-count" data-cart-count>0</span>
-        </a>
         <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -37,59 +32,47 @@
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Contato</p>
-        <h1>Conte sua ideia. A gente retorna com os próximos passos.</h1>
-        <p class="section-text">Fale sobre o seu projeto, envie referências e tire dúvidas. Respondemos para alinhar detalhes, viabilidade e caminho de execução.</p>
+        <h1>Vamos tirar sua ideia do papel.</h1>
+        <p class="section-text">Envie as referências, o que você quer produzir e, se possível, medidas ou prazo. A LN Design retorna com os próximos passos.</p>
       </div>
     </section>
 
     <section class="section section-tight">
-      <div class="container contact-grid">
-        <div>
-          <div class="contact-card">
-            <p class="eyebrow">Canais</p>
-            <h2>Fale com a NEXFORM.</h2>
-            <p class="section-text">Se preferir, chame direto por um dos canais abaixo.</p>
-            <div class="contact-list">
-              <a href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">WhatsApp: (00) 00000-0000</a>
-              <a href="https://instagram.com/nexform" target="_blank" rel="noreferrer">Instagram: @nexform</a>
-              <a href="mailto:contato@nexform.com">E-mail: contato@nexform.com</a>
-            </div>
+      <div class="container contact-layout">
+        <div class="panel contact-panel">
+          <p class="eyebrow">Canais diretos</p>
+          <h2>Fale com a LN Design.</h2>
+          <p>Você pode entrar em contato pelos canais abaixo para orçamento, dúvidas ou para iniciar o desenvolvimento do seu projeto.</p>
+          <div class="contact-list">
+            <a href="https://instagram.com/nexform" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="mailto:contato@nexform.com">E-mail: contato@nexform.com</a>
           </div>
         </div>
 
-        <form class="contact-form" id="contact-form">
-          <label>
-            Nome
-            <input type="text" name="nome" required>
-          </label>
-          <label>
-            WhatsApp ou E-mail
-            <input type="text" name="contato" required>
-          </label>
-          <label>
-            O que você quer desenvolver?
-            <textarea name="mensagem" required></textarea>
-          </label>
-          <label>
-            Referências/links (opcional)
-            <input type="text" name="referencias">
-          </label>
-          <label>
-            Prazo desejado (opcional)
-            <input type="text" name="prazo">
-          </label>
-          <button class="btn btn-primary" type="submit">Enviar mensagem</button>
-          <p class="form-note" id="form-note">Respondemos o mais rápido possível.</p>
-        </form>
+        <div class="panel form-panel">
+          <p class="eyebrow">Formulário</p>
+          <form class="contact-form" id="contact-form">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome" required>
+
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="seu@email.com" required>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Descreva a ideia, referências, medidas e prazo se houver." required></textarea>
+
+            <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+            <p class="form-note" id="form-note">Ao enviar, o app de e-mail será aberto com os dados preenchidos.</p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> NEXFORM. Modelagem e impressão 3D sob medida.</p>
+      <p>© <span id="year"></span> LN Design. Modelagem e impressão 3D sob medida.</p>
       <div class="footer-links">
-        <a href="loja.html">Loja</a>
         <a href="catalogo.html">Catálogo</a>
       </div>
     </div>

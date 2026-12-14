@@ -31,39 +31,18 @@
     });
   }
 
-  function readStorage(key, fallback) {
-    try {
-      const value = JSON.parse(localStorage.getItem(key));
-      return value === null ? fallback : value;
-    } catch (error) {
-      return fallback;
-    }
-  }
-
-  // Contador do carrinho
-  const cart = readStorage('nexformCart', []);
-  const count = Array.isArray(cart)
-    ? cart.reduce(function (sum, item) {
-        return sum + (Number(item.qty) || 0);
-      }, 0)
-    : 0;
-
-  document.querySelectorAll('[data-cart-count]').forEach(function (el) {
-    el.textContent = String(count);
-  });
-
-  // Nome do cliente logado
-  const user = readStorage('nexformUser', null);
-  const userLink = document.querySelector('[data-user-link]');
-  if (userLink && user && user.name) {
-    userLink.textContent = String(user.name).split(' ')[0];
-    userLink.classList.add('is-logged');
-    userLink.title = 'Conta de ' + user.name;
-  }
-
   // Formulário de contato (demonstração)
   const form = document.getElementById('contact-form');
   const note = document.getElementById('form-note');
+  const message = document.getElementById('mensagem');
+
+  // Pré-preenche a mensagem quando o visitante vem de um projeto do catálogo
+  const params = new URLSearchParams(window.location.search);
+  const project = params.get('projeto');
+  if (message && !message.value && project) {
+    message.value = 'Olá! Tenho interesse em um projeto parecido com "' + project + '". Podemos conversar sobre referências, medidas e prazo?';
+  }
+
   if (form && note) {
     form.addEventListener('submit', function (event) {
       event.preventDefault();
