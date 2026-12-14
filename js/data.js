@@ -16,8 +16,8 @@ window.NEXFORM_CATEGORIES = [
   },
   {
     id: 'personalizado',
-    label: 'Crie seu modelamento',
-    description: 'Traga sua ideia: desenvolvemos a modelagem do zero, com o Sor Igor como exemplo.'
+    label: 'Desenvolva seu trabalho',
+    description: 'Tem uma ideia, um desenho ou uma referência? A LN Design modela do zero e transforma em peça.'
   }
 ];
 
@@ -28,7 +28,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Bridão',
     tag: 'Enfeite técnico',
     category: 'enfeites',
-    price: 89,
     image: 'imagens/bridao.jpg',
     model: 'modelos/enfeites/bridao.glb',
     summary: 'Peça técnica/enfeite desenvolvida com atenção à forma, aplicação e viabilidade de produção.',
@@ -39,7 +38,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Enfeite Cavalo-Marinho',
     tag: 'Enfeite decorativo',
     category: 'enfeites',
-    price: 119,
     image: 'imagens/enfeite-cavalo-marinho.jpg',
     model: 'modelos/enfeites/enfeite-cavalo-marinho.glb',
     summary: 'Enfeite decorativo em formato de cavalo-marinho, com curvas orgânicas e relevo detalhado.',
@@ -52,7 +50,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Medalha Barão',
     tag: 'Moeda comemorativa',
     category: 'moedas',
-    price: 89,
     image: 'imagens/medalha-barao.jpg',
     model: 'modelos/moedas/medalha-barao.glb',
     summary: 'Medalha comemorativa com brasão em alto relevo, modelada para leitura nítida em qualquer escala.',
@@ -63,7 +60,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Medalha Egito',
     tag: 'Moeda comemorativa',
     category: 'moedas',
-    price: 89,
     image: 'imagens/medalha-egito.jpg',
     model: 'modelos/moedas/medalha-egito.glb',
     summary: 'Moeda temática inspirada no Egito antigo, com símbolos e relevos marcantes.',
@@ -74,7 +70,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Medalha Iron Side',
     tag: 'Moeda comemorativa',
     category: 'moedas',
-    price: 79,
     image: 'imagens/medalha-iron-side.jpg',
     model: 'modelos/moedas/medalha-iron-side.glb',
     summary: 'Medalha personalizada Iron Side, desenvolvida para aplicação específica e produção sob medida.',
@@ -85,7 +80,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Medalha Snake',
     tag: 'Moeda comemorativa',
     category: 'moedas',
-    price: 89,
     image: 'imagens/medalha-snake.jpg',
     model: 'modelos/moedas/medalha-snake.glb',
     summary: 'Medalha com serpente enrolada em alto relevo, criada para contraste visual e detalhe fino.',
@@ -98,7 +92,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Batman',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 189,
     image: 'imagens/batman.jpg',
     model: 'modelos/personagens/batman.glb',
     summary: 'Action figure do Batman com pose marcante, capa e detalhes de armadura.',
@@ -109,7 +102,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Bumblebee',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 179,
     image: 'imagens/bumblebee.jpg',
     model: 'modelos/personagens/bumblebee.glb',
     summary: 'Miniatura do Bumblebee com foco em detalhes mecânicos e leitura de formas.',
@@ -120,7 +112,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Gaara',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 179,
     image: 'imagens/gaara.jpg',
     model: 'modelos/personagens/gaara.glb',
     summary: 'Action figure do Gaara com modelagem detalhada de rosto, roupa e acabamento.',
@@ -131,7 +122,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Gohan',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 179,
     image: 'imagens/gohan.jpg',
     model: 'modelos/personagens/gohan.glb',
     summary: 'Action figure personalizada do Gohan, pensada para boa leitura visual e produção em 3D.',
@@ -142,29 +132,16 @@ window.NEXFORM_PRODUCTS = [
     title: 'Homem de Ferro',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 189,
     image: 'imagens/homem-de-ferro.jpg',
     model: 'modelos/personagens/homem-de-ferro.glb',
     summary: 'Action figure personalizada inspirada no Homem de Ferro, com foco em pose, detalhes e preparo para impressão 3D.',
     description: 'Modelagem desenvolvida para destacar volumes, armadura e presença visual. Pode ser adaptada em escala, partes e acabamento conforme o objetivo do projeto.'
   },
   {
-    id: 'luana',
-    title: 'Luana',
-    tag: 'Action figure personalizada',
-    category: 'personagens',
-    price: 179,
-    image: 'imagens/luana.jpg',
-    model: 'modelos/personagens/luana.glb',
-    summary: 'Miniatura personalizada da Luana, criada a partir de referências e ajustada peça a peça.',
-    description: 'Modelo desenvolvido para valorizar pose, proporção e detalhes do personagem. Pode ser produzido em diferentes escalas, com base e acabamento sob medida.'
-  },
-  {
     id: 'pica-pau',
     title: 'Pica-Pau',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 169,
     image: 'imagens/pica-pau.jpg',
     model: 'modelos/personagens/pica-pau.glb',
     summary: 'Action figure do Pica-Pau com formas expressivas e acabamento divertido.',
@@ -175,7 +152,6 @@ window.NEXFORM_PRODUCTS = [
     title: 'Poseidon',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 199,
     image: 'imagens/poseidon.jpg',
     model: 'modelos/personagens/poseidon.glb',
     summary: 'Escultura do Poseidon com composição imponente, tridente e detalhes de armadura.',
@@ -186,38 +162,10 @@ window.NEXFORM_PRODUCTS = [
     title: 'Superman',
     tag: 'Action figure personalizada',
     category: 'personagens',
-    price: 189,
     image: 'imagens/superman.jpg',
     model: 'modelos/personagens/superman.glb',
     summary: 'Action figure do Superman com pose clássica e capa em movimento.',
     description: 'Modelagem com foco em silhueta e leitura visual, pronta para impressão 3D. Escala, base e acabamento podem ser personalizados.'
-  },
-
-  /* ---------- Crie seu modelamento ---------- */
-  {
-    id: 'sor-igor',
-    title: 'Sor Igor',
-    tag: 'Modelagem personalizada',
-    category: 'personalizado',
-    price: 0,
-    priceLabel: 'Sob consulta',
-    image: 'imagens/sor-igor.jpg',
-    model: 'modelos/personalizado/sor-igor.glb',
-    summary: 'Exemplo de modelamento personalizado: o Sor Igor foi construído a partir de referências, com pose e detalhes definidos sob medida.',
-    description: 'Do briefing às referências, a NEXFORM modela o personagem com foco em semelhança, leitura de volumes e viabilidade de impressão. Este é um exemplo real de projeto personalizado — o seu pode começar com uma ideia, um desenho ou fotos.'
-  },
-  {
-    id: 'miniatura-personalizada',
-    title: 'Monte a sua miniatura',
-    tag: 'Serviço personalizado',
-    category: 'personalizado',
-    price: 0,
-    priceLabel: 'Sob consulta',
-    storeOnly: true,
-    image: 'imagens/sor-igor.jpg',
-    model: 'modelos/personalizado/sor-igor.glb',
-    summary: 'Escolha referências, pose e detalhes para criar uma miniatura personalizada do seu jeito.',
-    description: 'Conte quem ou o que você quer transformar em miniatura, envie referências e defina o tamanho desejado. A NEXFORM avalia a viabilidade, sugere ajustes e monta o projeto com você.'
   }
 ];
 
